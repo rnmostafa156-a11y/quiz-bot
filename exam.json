@@ -1,29 +1,227 @@
 {
- "version": 4,
- "title": "تجربة سريعة",
- "seconds": 30,
- "questions": [
-  {
-   "question": "Which route gives the fastest effect of a drug?",
-   "options": [
-    "Oral",
-    "Intravenous",
-    "Topical",
-    "Rectal"
-   ],
-   "answer": 1,
-   "explanation": "Intravenous goes straight into the blood, so it acts fastest. — الوريد أسرع طريق لأن الدوا بيدخل الدم على طول."
-  },
-  {
-   "question": "Which of these is a sign of hypoglycemia?",
-   "options": [
-    "Shakiness and sweating",
-    "Slow deep breathing",
-    "Passing a lot of urine",
-    "Very dry skin"
-   ],
-   "answer": 0,
-   "explanation": "Low blood sugar causes shakiness, sweating and confusion. — نقص السكر بيسبب رعشة وعرق ولخبطة."
-  }
- ]
+  "version": 5,
+  "title": "مراجعة الميد",
+  "seconds": 60,
+  "questions": [
+    {
+      "question": "A team prepares to start CPR. Which situation warrants this response?",
+      "options": [
+        "When a person is choking but still coughing effectively",
+        "When a person's heart or breathing stops",
+        "When a person's blood sugar drops",
+        "When a person briefly faints and resumes normal breathing"
+      ],
+      "answer": 1,
+      "explanation": ""
+    },
+    {
+      "question": "During CPR, what are chest compressions intended to accomplish before the heart can pump effectively on its own?",
+      "options": [
+        "They restore normal heart rhythm by delivering a shock",
+        "They clear a foreign body from the airway",
+        "They directly expand the lungs to draw in air",
+        "They keep oxygen moving to the brain and organs"
+      ],
+      "answer": 3,
+      "explanation": ""
+    },
+    {
+      "question": "A family asks which changes a dementia diagnosis can account for. Which description best answers them?",
+      "options": [
+        "A condition affecting memory and behavior",
+        "An infection defined by its infectious cause",
+        "A condition mainly affecting lung function",
+        "An expected part of healthy aging"
+      ],
+      "answer": 0,
+      "explanation": ""
+    },
+    {
+      "question": "A saturated fatty acid has 36 carbon atoms. How many rounds of beta-oxidation are needed to break down its carbon chain completely?",
+      "options": [
+        "16",
+        "14",
+        "17",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": ""
+    },
+    {
+      "question": "Ketone bodies formed in the liver have entered the bloodstream. Which term names their presence in blood?",
+      "options": [
+        "Ketonaemia (ketonemia)",
+        "Glucose production by gluconeogenesis",
+        "Fatty acid esterification",
+        "Lipolysis in adipose tissue"
+      ],
+      "answer": 0,
+      "explanation": ""
+    },
+    {
+      "question": "When acetone is formed during ketosis, which elimination routes match the course material?",
+      "options": [
+        "Biliary secretion alone",
+        "Feces alone",
+        "Urine and breath",
+        "Sweat alone"
+      ],
+      "answer": 2,
+      "explanation": ""
+    },
+    {
+      "question": "A nurse uses a telephone to convey a concern to a colleague. What is the concern itself called in the communication process?",
+      "options": [
+        "Feedback",
+        "Medium",
+        "Environment",
+        "Message"
+      ],
+      "answer": 3,
+      "explanation": ""
+    },
+    {
+      "question": "Two patients prefer different distances when speaking face to face. Which explanation best fits the concept of personal space?",
+      "options": [
+        "A formal communication rule set by the institution",
+        "Invisible bodily boundaries others should respect, learned culturally and individually",
+        "One standard distance applies across all cultures",
+        "A distance determined only by room size"
+      ],
+      "answer": 1,
+      "explanation": ""
+    },
+    {
+      "question": "A nurse says, “The handover left out two details,” rather than “You are careless.” Which principle does the F in TACTFUL stand for?",
+      "options": [
+        "Follow the instruction without discussing it",
+        "Face the other person throughout the exchange",
+        "Focus on behavior not on personality",
+        "Find the source of the problem first"
+      ],
+      "answer": 2,
+      "explanation": ""
+    },
+    {
+      "question": "A pathologist compares cells exposed to a harmful stimulus with healthy cells. Which findings would count as cell injury?",
+      "options": [
+        "Morphological or functional changes",
+        "Benign tumor formation",
+        "Death of the entire organism",
+        "Normal cell adaptation without injury"
+      ],
+      "answer": 0,
+      "explanation": ""
+    },
+    {
+      "question": "Coronary atherosclerosis reduces the blood supply to a region of myocardium, which subsequently atrophies. How is this atrophy classified?",
+      "options": [
+        "Atrophy from loss of nerve supply",
+        "Atrophy from loss of hormonal stimulation",
+        "Atrophy from external pressure",
+        "Vascular (ischemic) atrophy"
+      ],
+      "answer": 3,
+      "explanation": ""
+    },
+    {
+      "question": "A cell loses the ability to maintain its sodium and potassium gradients when the sodium pump fails. Which direction do those two ions move?",
+      "options": [
+        "No net change in either ion",
+        "Sodium entry and potassium exit",
+        "Calcium leaves, with no shift in sodium or potassium",
+        "Potassium entry and sodium exit"
+      ],
+      "answer": 1,
+      "explanation": ""
+    },
+    {
+      "question": "The team has an HIS proposal but has not committed to building it. What decision should its feasibility study support?",
+      "options": [
+        "To see whether it is possible to develop a system at a reasonable cost",
+        "Whether the system documentation matches the finished product",
+        "Whether normal test data process correctly",
+        "Which hardware and software designs should be finalized"
+      ],
+      "answer": 0,
+      "explanation": ""
+    },
+    {
+      "question": "A clinic picks one date to retire its manual records. Beginning that day, staff use only the new computer system. What implementation method is this?",
+      "options": [
+        "Staged method",
+        "Parallel method",
+        "Direct method",
+        "Incremental method"
+      ],
+      "answer": 2,
+      "explanation": ""
+    },
+    {
+      "question": "A patient registers at two clinics in the same organization. Which system helps staff find the existing registration rather than create a duplicate?",
+      "options": [
+        "Clinical Decision Support",
+        "Master Patient Index (MPI)",
+        "Patient Portals",
+        "Practice Management Software"
+      ],
+      "answer": 1,
+      "explanation": ""
+    },
+    {
+      "question": "While preparing to change a stoma appliance, the nurse checks the skin around the stoma before proceeding. Under which part of the procedure does this action belong?",
+      "options": [
+        "Teaching the patient to manage the appliance",
+        "Discarding the used appliance",
+        "Recording the care in the patient's chart",
+        "The assessment before the procedure"
+      ],
+      "answer": 3,
+      "explanation": ""
+    },
+    {
+      "question": "The nurse has finished cleansing the stoma and the surrounding skin. Which action should come next before the new appliance is fitted?",
+      "options": [
+        "Leave the area wet under the appliance",
+        "Pat dry",
+        "Wipe the area with alcohol",
+        "Rub the surrounding skin dry with a towel"
+      ],
+      "answer": 1,
+      "explanation": ""
+    },
+    {
+      "question": "A student notices rings marked at intervals on an NG tube. What is the purpose of these rings during the procedure?",
+      "options": [
+        "They serve as guide for insertion",
+        "To show when the tube expires",
+        "To identify the patient assigned to the tube",
+        "To indicate the acidity of gastric contents"
+      ],
+      "answer": 0,
+      "explanation": ""
+    },
+    {
+      "question": "لو بنقيّم أثر الإدمان على الاقتصاد، مش بس على صحة الفرد، أنهي مجموعة آثار تنطبق على اللي في الدرس؟",
+      "options": [
+        "تحسّن صحة العاملين وزيادة قدرتهم على العمل",
+        "زيادة مدّخرات الأسر وانخفاض تكاليف المكافحة",
+        "نمو الإنتاج وارتفاع أجور العاملين",
+        "إنفاق الفرد على المخدر، وإنفاق الدولة على المكافحة والمحاكمة والعقاب، وتعطيل طاقة الإنتاج"
+      ],
+      "answer": 3,
+      "explanation": ""
+    },
+    {
+      "question": "لو هنشرح معنى «التطرف» من أصل الكلمة، أنهي وصف أدق؟",
+      "options": [
+        "الرجوع لموقف سابق بعد تغييره",
+        "الخروج عن الدين وحده",
+        "الوقوف في الطرف بعيداً عن الوسط",
+        "التمسّك بالوسط من غير ميل لأي طرف"
+      ],
+      "answer": 2,
+      "explanation": ""
+    }
+  ]
 }
