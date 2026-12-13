@@ -386,10 +386,10 @@ try:
 except Exception:pass
 
 # EXAM1
-XU="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/exam.json"
-XVER="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/version.txt"
-XBOT="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/quiz_bot.py"
-XVERSION="1"
+XU="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/exam.json"
+XVER="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/version.txt"
+XBOT="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/quiz_bot.py"
+XVERSION="2"
 import os,sys,json,asyncio,time,httpx,py_compile,shutil,subprocess
 if os.environ.get("QB_SELFTEST")=="1":sys.exit(0)
 from telegram import InlineKeyboardButton as B,InlineKeyboardMarkup as K
@@ -529,7 +529,10 @@ def XUP():
   r0=httpx.get(XVER,timeout=6);v=r0.text.strip() if r0.status_code==200 else ""
  except:print("UPDATE SKIP (no net)",flush=True);return
  if not v:print("UPDATE SKIP (no version)",flush=True);return
- if v==XVERSION:print("UPDATE SKIP (latest "+v+")",flush=True);return
+ try:
+  if int(v)<=int(XVERSION):print("UPDATE SKIP (latest "+v+")",flush=True);return
+ except:
+  if v==XVERSION:print("UPDATE SKIP (latest "+v+")",flush=True);return
  try:
   r1=httpx.get(XBOT,timeout=20);src=r1.text if r1.status_code==200 else ""
  except:print("UPDATE SKIP (download)",flush=True);return
