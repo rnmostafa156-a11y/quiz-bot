@@ -1,0 +1,225 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "question": "Which is an example of nonverbal communication?",
+   "options": [
+    "Writing instructions",
+    "Eye contact",
+    "Explaining medication",
+    "Confidentiality statement"
+   ],
+   "answer": 1,
+   "explanation": "Eye contact sends meaning without words. — التواصل بالعين من غير كلام، فده غير لفظي."
+  },
+  {
+   "question": "What does empathy mean?",
+   "options": [
+    "Feeling sorry without action",
+    "Understanding and showing concern",
+    "Talking loudly",
+    "Ignoring the problem"
+   ],
+   "answer": 1,
+   "explanation": "Empathy is understanding another person's feelings and showing you care. — التعاطف إنك تفهم إحساس التاني وتهتم بيه."
+  },
+  {
+   "question": "Why is confidentiality important?",
+   "options": [
+    "It saves paper",
+    "It helps patients trust and share honestly",
+    "It makes nurses talk less",
+    "It improves posture"
+   ],
+   "answer": 1,
+   "explanation": "Patients share private things only when they trust you to keep them safe. — المريض بيحكي بس لما يثق إنك بتحفظ سره."
+  },
+  {
+   "question": "My uncle ........",
+   "options": [
+    "has fifty years",
+    "has fifty years old",
+    "is fifty age",
+    "is fifty years old"
+   ],
+   "answer": 3,
+   "explanation": "For age we say be + number + years old, not have. — العمر بنقوله is ... years old مش has."
+  },
+  {
+   "question": "That lady is ........ one in this club.",
+   "options": [
+    "prettier",
+    "most pretty",
+    "more pretty",
+    "the prettiest"
+   ],
+   "answer": 3,
+   "explanation": "We compare one to all in the club, so we use the superlative: the prettiest. — بنقارن واحدة بالكل، فبنستخدم التفضيل the prettiest."
+  },
+  {
+   "question": "Mary found a pair of old shoes and ........",
+   "options": [
+    "put on it",
+    "put on them",
+    "put it on",
+    "put them on"
+   ],
+   "answer": 3,
+   "explanation": "Shoes is plural, so the pronoun is them, and it comes before on. — shoes جمع، فالضمير them وبييجي قبل on."
+  },
+  {
+   "question": "What are the \"five rights\" of medication?",
+   "options": [
+    "Right dose, right bed, right drug, right chart, right hand",
+    "Right patient, right drug, right dose, right route, right time",
+    "Right nurse, right hospital, right form, right age, right day",
+    "Right language, right education, right note, right food, right unit"
+   ],
+   "answer": 1,
+   "explanation": "The standard five rights are: right patient, right drug, right dose, right route, right time. — الحقوق الخمسة: المريض، الدوا، الجرعة، الطريقة، الوقت."
+  },
+  {
+   "question": "Why must prescriptions be checked carefully?",
+   "options": [
+    "Because handwriting and abbreviations may be unclear",
+    "Because nurses want to practice reading",
+    "Because patients do not like doctors",
+    "Because prescriptions are optional"
+   ],
+   "answer": 0,
+   "explanation": "Handwriting and abbreviations can be misread, and a misread order can harm the patient. — الخط والاختصارات ممكن تتقرأ غلط، والغلط بيأذي المريض."
+  },
+  {
+   "question": "Which is an example of oral medication?",
+   "options": [
+    "Tablet",
+    "Intravenous injection",
+    "Intramuscular injection",
+    "Subcutaneous injection"
+   ],
+   "answer": 0,
+   "explanation": "Oral means by mouth, so a tablet is the oral form. — oral يعني عن طريق الفم، فالقرص هو الشكل الفموي."
+  },
+  {
+   "question": "Why is elderly care important in nursing?",
+   "options": [
+    "Because elderly patients are very quiet",
+    "Because the population is aging and they have special needs",
+    "Because it saves money for hospitals",
+    "Because nurses prefer older patients"
+   ],
+   "answer": 1,
+   "explanation": "The number of older adults is rising and they have special needs. — عدد كبار السن بيزيد واحتياجاتهم مختلفة."
+  },
+  {
+   "question": "What is a common mobility problem in elderly patients?",
+   "options": [
+    "Broken arms",
+    "Arthritis and balance issues",
+    "Loud talking",
+    "Vision loss"
+   ],
+   "answer": 1,
+   "explanation": "Arthritis and balance problems are the usual causes of poor mobility. — التهاب المفاصل ومشاكل التوازن أكتر أسباب صعوبة الحركة."
+  },
+  {
+   "question": "Why is fall prevention important?",
+   "options": [
+    "Falls cause long hospital stays and loss of independence",
+    "Falls make nurses stronger",
+    "Falls are common in children",
+    "Falls improve memory"
+   ],
+   "answer": 0,
+   "explanation": "A fall can mean a long hospital stay, a fracture and lost independence. — الوقعة ممكن تعني إقامة طويلة وكسر وفقدان الاستقلالية."
+  },
+  {
+   "question": "What is CPR used for?",
+   "options": [
+    "When a patient is hungry",
+    "When a person's heart or breathing stops",
+    "When a nurse is tired",
+    "When a patient is awake"
+   ],
+   "answer": 1,
+   "explanation": "CPR keeps blood and oxygen moving when the heart or breathing stops. — الإنعاش بيحافظ على الدم والأكسجين لما القلب أو النفس يقف."
+  },
+  {
+   "question": "What should be checked first in an emergency?",
+   "options": [
+    "The patient's shoes",
+    "The scene safety",
+    "The patient's wallet",
+    "The nurse's phone"
+   ],
+   "answer": 1,
+   "explanation": "Check the scene first so you do not become a second victim. — اتأكد من أمان المكان الأول عشان متبقاش إصابة تانية."
+  },
+  {
+   "question": "What should the nurse do if the patient is unresponsive?",
+   "options": [
+    "Start reading notes",
+    "Call for help and activate emergency services",
+    "Give water",
+    "Wait quietly"
+   ],
+   "answer": 1,
+   "explanation": "Call for help and activate emergency services immediately. — اطلب مساعدة واتصل بالطوارئ فورًا."
+  },
+  {
+   "question": "What is pediatric nursing focused on?",
+   "options": [
+    "Care of elderly patients",
+    "Care of children and adolescents",
+    "Surgical operations",
+    "Emergency CPR"
+   ],
+   "answer": 1,
+   "explanation": "Pediatric nursing is the care of children and adolescents. — تمريض الأطفال معناه رعاية الأطفال والمراهقين."
+  },
+  {
+   "question": "Why are growth and development important in pediatric nursing?",
+   "options": [
+    "They help detect normal or delayed progress",
+    "They improve handwriting",
+    "They prevent accidents",
+    "They reduce hospital costs"
+   ],
+   "answer": 0,
+   "explanation": "Tracking growth shows whether development is normal or delayed. — متابعة النمو بتبيّن إذا كان التطور طبيعي ولا متأخر."
+  },
+  {
+   "question": "What is the purpose of vaccination?",
+   "options": [
+    "To increase appetite",
+    "To protect against diseases",
+    "To improve growth",
+    "To calm children"
+   ],
+   "answer": 1,
+   "explanation": "Vaccines train the immune system before exposure to the disease. — التطعيم بيجهّز المناعة قبل التعرض للمرض."
+  },
+  {
+   "question": "The word 'diagnosis' is closest in meaning to:",
+   "options": [
+    "treatment",
+    "identification",
+    "prevention",
+    "therapy"
+   ],
+   "answer": 1,
+   "explanation": "Diagnosis means identifying the disease. — التشخيص يعني تحديد المرض."
+  },
+  {
+   "question": "The word 'symptom' is closest in meaning to:",
+   "options": [
+    "sign",
+    "cure",
+    "disease",
+    "prevention"
+   ],
+   "answer": 0,
+   "explanation": "A symptom is a sign of illness that the patient feels. — الأعراض علامة على المرض بيحس بيها المريض."
+  }
+ ]
+}
