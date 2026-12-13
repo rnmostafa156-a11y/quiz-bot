@@ -993,11 +993,11 @@ try:
 except Exception:pass
 
 # EXAM1
-XU="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/exam.json"
-XVER="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/version.txt"
-XBOT="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/quiz_bot.py"
-XVERSION="3"
-import os,sys,json,asyncio,time,httpx,py_compile,shutil,subprocess,urllib.parse as UP
+XU="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/exam.json"
+XVER="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/version.txt"
+XBOT="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/quiz_bot.py"
+XVERSION="4"
+import os,sys,json,asyncio,time,datetime,csv,httpx,py_compile,shutil,subprocess,urllib.parse as UP
 if os.environ.get("QB_SELFTEST")=="1":sys.exit(0)
 from telegram import InlineKeyboardButton as B,InlineKeyboardMarkup as K
 from telegram.ext import CallbackQueryHandler as C,CommandHandler as H,MessageHandler as M,ApplicationHandlerStop as S,filters as F,PollAnswerHandler as PH
@@ -1067,7 +1067,7 @@ async def XFIN(uid,c,cid):
  if not r:return
  k=str(uid)
  if k not in XD["p"]:
-  XD["p"][k]={"n":r["n"],"c":r["sc"],"a":len(XD["q"]),"s":int(r["tt"])};XV()
+  XD["p"][k]={"n":r["n"],"c":r["sc"],"a":len(XD["q"]),"w":r["an"]-r["sc"],"mi":len(XD["q"])-r["an"],"s":int(r["tt"]),"t":time.time()};XV()
  ks=[x[0] for x in XS()]
  rk=ks.index(k)+1 if k in ks else 0
  w=r["an"]-r["sc"];mi=len(XD["q"])-r["an"]
@@ -1156,6 +1156,33 @@ async def XCB(up,c):
    return await XQN(u.id,c,q.message.chat_id)
  except:pass
  finally:raise S()
+def XSAFE(t):
+ s="".join(ch for ch in str(t) if ch.isalnum() or ch in " -_").strip().replace(" ","_")[:40]
+ return s or "exam"
+def XDT(t):
+ try:return datetime.datetime.fromtimestamp(float(t)).strftime("%Y-%m-%d %H:%M")
+ except:return ""
+async def XRES(up,c):
+ try:
+  m=up.effective_message
+  if up.effective_user.id!=OWNER_ID:return await m.reply_text("افتح لينك الامتحان")
+  ks=[k for k,_ in XS()]
+  p=os.path.expanduser("~/.ex_results.csv")
+  with open(p,"w",encoding="utf-8-sig",newline="") as f:
+   w=csv.writer(f)
+   w.writerow(["الاسم","المعرف","الصحيحة","الخاطئة","الفائتة","الوقت","المركز","التاريخ"])
+   for i,k in enumerate(ks):
+    v=XD["p"][k];a=int(v.get("a",0) or 0);co=int(v.get("c",0) or 0)
+    wr=v.get("w");mi=v.get("mi")
+    if wr is None or mi is None:wr=max(0,a-co);mi=0
+    w.writerow([v.get("n",""),k,co,int(wr),int(mi),XT(v.get("s",0)),i+1,XDT(v.get("t"))])
+  fn="results-%s-%s.csv"%(XSAFE(XD["title"] or "exam"),datetime.date.today().isoformat())
+  with open(p,"rb") as f:
+   await c.bot.send_document(chat_id=m.chat_id,document=f,filename=fn,caption="%d طالب · %s"%(len(ks),XD["title"] or "الامتحان"))
+ except Exception as e:
+  try:await up.effective_message.reply_text("فشل: "+str(e)[:150])
+  except:pass
+ finally:raise S()
 def XUP():
  if os.environ.get("QB_UPDATED"):print("UPDATE SKIP (tried)",flush=True);return
  try:
@@ -1192,7 +1219,7 @@ def exam(app):
  try:
   try:XD.update(json.load(open(XJ)))
   except:pass
-  for x in (H("start",XST),H("exam",XEX),H("stop",XSTOP),C(XCB,pattern="^ex:"),PH(XPA)):app.add_handler(x,group=-1)
+  for x in (H("start",XST),H("exam",XEX),H("stop",XSTOP),H("results",XRES),C(XCB,pattern="^ex:"),PH(XPA)):app.add_handler(x,group=-1)
   for x in (M(F.Document.ALL,XDOC),M(F.TEXT,XTXT)):app.add_handler(x,group=-3)
   print("EXAM",flush=True)
   XUP()
