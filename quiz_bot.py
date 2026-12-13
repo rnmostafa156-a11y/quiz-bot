@@ -2,7 +2,7 @@ import os, io, json, re, asyncio, time
 import httpx
 from pypdf import PdfReader
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ReplyKeyboardMarkup, BotCommand
-from telegram.error import RetryAfter, TelegramError
+from telegram.error import RetryAfter, TelegramError, Forbidden, BadRequest
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, PollHandler, ContextTypes, filters, CallbackQueryHandler
 
 HOME = os.path.expanduser("~")
@@ -900,8 +900,19 @@ async def _on_ready(app):
         pass
 
 
+async def _on_error(up, ctx):
+    try:
+        e = ctx.error
+        if isinstance(e, (Forbidden, BadRequest)):
+            print("SKIP SEND " + repr(e)[:120], flush=True)
+            return
+        print("ERR " + repr(e)[:200], flush=True)
+    except Exception:
+        pass
+
 def main():
     app = ApplicationBuilder().token(BOT_TOKEN).post_init(_on_ready).build()
+    app.add_error_handler(_on_error)
     app.add_handler(CommandHandler("myid", myid))
     for name, fn in (("start", start), ("reset", reset), ("channel", channel),
                      ("unlink", unlink), ("count", count), ("status", status), ("stats", stats)):
@@ -996,7 +1007,7 @@ except Exception:pass
 XU="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/exam.json"
 XVER="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/version.txt"
 XBOT="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/quiz_bot.py"
-XVERSION="4"
+XVERSION="5"
 import os,sys,json,asyncio,time,datetime,csv,httpx,py_compile,shutil,subprocess,urllib.parse as UP
 if os.environ.get("QB_SELFTEST")=="1":sys.exit(0)
 from telegram import InlineKeyboardButton as B,InlineKeyboardMarkup as K
@@ -1075,7 +1086,8 @@ async def XFIN(uid,c,cid):
  try:me=(await c.bot.get_me()).username
  except:me=""
  L="https://t.me/%s?start=exam"%me
- await c.bot.send_message(cid,"🏁 انتهى اختبار «%s»!\n\nقمت بالإجابة على %d سؤال:\n\n✅ الصحيحة — %d\n❌ الخاطئة — %d\n⏳ الفائتة — %d\n⏱ %s ث\n\nالمركز الـ %d من أصل %d.\n\nيمكنك إعادة خوض هذا الاختبار لكن لن تتمكن من تغيير مركزك على لائحة المتصدرين."%(XD["title"] or "الامتحان",r["an"],r["sc"],w,mi,t,rk,len(ks)),reply_markup=K([[B("حاول مجددًا",callback_data="ex:go")],[B("مشاركة الاختبار",url="https://t.me/share/url?url="+UP.quote(L,safe="")+"&text="+UP.quote(XD["title"] or "الامتحان",safe=""))]]))
+ try:await c.bot.send_message(cid,"🏁 انتهى اختبار «%s»!\n\nقمت بالإجابة على %d سؤال:\n\n✅ الصحيحة — %d\n❌ الخاطئة — %d\n⏳ الفائتة — %d\n⏱ %s ث\n\nالمركز الـ %d من أصل %d.\n\nيمكنك إعادة خوض هذا الاختبار لكن لن تتمكن من تغيير مركزك على لائحة المتصدرين."%(XD["title"] or "الامتحان",r["an"],r["sc"],w,mi,t,rk,len(ks)),reply_markup=K([[B("حاول مجددًا",callback_data="ex:go")],[B("مشاركة الاختبار",url="https://t.me/share/url?url="+UP.quote(L,safe="")+"&text="+UP.quote(XD["title"] or "الامتحان",safe=""))]]))
+ except Exception:pass
 async def XPA(up,c):
  a=up.poll_answer
  try:
@@ -1196,7 +1208,7 @@ def XUP():
  try:
   r1=httpx.get(XBOT,timeout=20);src=r1.text if r1.status_code==200 else ""
  except:print("UPDATE SKIP (download)",flush=True);return
- if "EXAM1" not in src or len(src)<5000:print("UPDATE SKIP (bad file)",flush=True);return
+ if "EXAM1" not in src or len(src)<5000 or ('XVERSION="%s"'%v) not in src:print("UPDATE SKIP (bad file)",flush=True);return
  tmp=__file__+".new"
  try:open(tmp,"w",encoding="utf-8").write(src)
  except:print("UPDATE SKIP (write)",flush=True);return
