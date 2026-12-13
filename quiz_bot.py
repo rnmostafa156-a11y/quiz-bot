@@ -993,9 +993,9 @@ try:
 except Exception:pass
 
 # EXAM1
-XU="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/exam.json"
-XVER="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/version.txt"
-XBOT="https://cdn.jsdelivr.net/gh/rnmostafa156-a11y/quiz-bot@main/quiz_bot.py"
+XU="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/exam.json"
+XVER="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/version.txt"
+XBOT="https://raw.githubusercontent.com/rnmostafa156-a11y/quiz-bot/main/quiz_bot.py"
 XVERSION="3"
 import os,sys,json,asyncio,time,httpx,py_compile,shutil,subprocess,urllib.parse as UP
 if os.environ.get("QB_SELFTEST")=="1":sys.exit(0)
